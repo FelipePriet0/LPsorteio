@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MZNET | Sorteio PS5</title>
+    <meta
+      name="description"
+      content="Participe do sorteio e receba ofertas especiais da MZNET."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="form-shell">
+      <div class="wifi-bg" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <header class="logo-header" aria-label="MZNET">
+        <img src="./assets/mznet-logo.png" alt="MZNET" />
+      </header>
+
+      <div class="progress" aria-hidden="true">
+        <div class="progress__bar" id="progressBar"></div>
+      </div>
+
+      <form class="stage" id="leadForm" novalidate>
+        <input
+          class="hp"
+          type="text"
+          name="website"
+          tabindex="-1"
+          autocomplete="off"
+          aria-hidden="true"
+        />
+
+        <div class="step-meta">
+          <span id="stepNumber">1</span>
+        </div>
+
+        <section id="stepHost" aria-live="polite"></section>
+
+        <p class="error" id="errorMessage" role="alert"></p>
+
+        <div class="actions">
+          <button class="primary" type="submit" id="nextButton">OK</button>
+        </div>
+      </form>
+
+      <section class="done" id="doneScreen" hidden>
+        <div class="done__mark">✓</div>
+        <h1>Cadastro recebido</h1>
+        <p>
+          Obrigado por participar. Se voce ganhar o PS5 ou tiver uma oferta
+          disponível para sua região, o time da MZNET chama no WhatsApp.
+        </p>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
